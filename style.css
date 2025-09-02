@@ -1,0 +1,19 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.accordion button{
+    width: 100%;
+    background-color: green;
+    color: white;
+    padding: 25px;
+    font-size: 25px;
+    cursor: pointer;
+}
+.accordion p{
+    display: none;
+}
+.accordion p.active{
+    display: block;
+}
